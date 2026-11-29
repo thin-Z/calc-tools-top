@@ -10,9 +10,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Badge Maker Online - Turn Photos into Tinplate Button Badges with A4 Print Sheet</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-    <meta name="description" content="Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32-75mm sizes, all local in your browser.">
+    <meta name="description" content="Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32/44/58/70/75mm sizes, all local in your browser.">
     <meta property="og:title" content="Badge Maker Online - Turn Photos into Tinplate Button Badges with A4 Print Sheet">
-    <meta property="og:description" content="Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32-75mm sizes, all local in your browser.">
+    <meta property="og:description" content="Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32/44/58/70/75mm sizes, all local in your browser.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.calc-tools.top/en/image/badge-maker">
     <meta property="og:image" content="https://www.calc-tools.top/assets/og-image.png">
@@ -22,7 +22,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:image" content="https://www.calc-tools.top/assets/og-image.png">
     <meta name="twitter:title" content="Badge Maker Online - Turn Photos into Tinplate Button Badges with A4 Print Sheet">
-    <meta name="twitter:description" content="Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32-75mm sizes, all local in your browser.">
+    <meta name="twitter:description" content="Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32/44/58/70/75mm sizes, all local in your browser.">
 
     <link rel="canonical" href="https://www.calc-tools.top/en/image/badge-maker">
     <link rel="alternate" hreflang="en" href="https://www.calc-tools.top/en/image/badge-maker">
@@ -55,7 +55,7 @@
         "@type": "SoftwareApplication",
         "name": "Badge Maker",
         "url": "https://www.calc-tools.top/en/image/badge-maker",
-        "description": "Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32-75mm sizes, all local in your browser.",
+        "description": "Free tinplate badge maker: crop a photo into a circle, preview a realistic finish, export a 300 DPI A4 print sheet. 32/44/58/70/75mm sizes, all local in your browser.",
         "applicationCategory": "UtilitiesApplication",
         "operatingSystem": "Web",
         "inLanguage": "en"
@@ -68,18 +68,18 @@
         "mainEntity": [
             {
                 "@type": "Question",
-                "name": "What pixel size is the single exact-size PNG at the default 58mm spec?",
+                "name": "What pixel size is the single exact-size PNG at the default 70mm spec?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The tool exports at 300 DPI: with-bleed pixels = total diameter(mm) × 300 ÷ 25.4. At the default 58mm spec the with-bleed diameter is 64mm, so it exports as a 756 × 756 px square PNG; the inner cut circle is about 685px and the safe-area radius about 319px. With the default 11% text ratio the font size is about 75px."
+                    "text": "The tool exports at 300 DPI: with-bleed pixels = total diameter(mm) × 300 ÷ 25.4. At the default 70mm spec the with-bleed diameter is 76mm, so it exports as a 898 × 898 px square PNG; the inner cut circle is about 827px and the safe-area radius about 390px. With the default 11% text ratio the font size is about 91px."
                 }
             },
             {
                 "@type": "Question",
-                "name": "Why does the A4 sheet default to 20 badges but only export 8?",
+                "name": "Why does the A4 sheet default to 20 badges but only export 6?",
                 "acceptedAnswer": {
                     "@type": "Answer",
-                    "text": "The printable area of A4 is limited by an 8mm margin on each side. At 58mm the cell is 756px, so A4 (2480 × 3508 px) fits at most 2 columns × 4 rows = 8 badges; choosing 20 is auto-clamped to 8 (block about 1547 × 3129px). To fit more, use a smaller spec: 32mm fits up to 35, 44mm up to 15."
+                    "text": "The printable area of A4 is limited by an 8mm margin on each side. At 70mm the cell is 898px, so A4 (2480 × 3508 px) fits at most 2 columns × 3 rows = 6 badges; choosing 20 is auto-clamped to 6 (block about 1831 × 2764px). To fit more, use a smaller spec: 58mm fits up to 8, 44mm up to 15, 32mm up to 35."
                 }
             },
             {
@@ -248,13 +248,14 @@
     <!-- 3 Size -->
     <section class="card" data-cat="spec">
       <h2 class="card-title">3 · Size</h2>
-      <div class="pill-grid pill-grid-4" id="specGroup">
+      <div class="pill-grid pill-grid-5" id="specGroup">
         <button type="button" class="pill" data-spec="32">32mm</button>
         <button type="button" class="pill" data-spec="44">44mm</button>
-        <button type="button" class="pill active" data-spec="58">58mm</button>
+        <button type="button" class="pill" data-spec="58">58mm</button>
+        <button type="button" class="pill active" data-spec="70">70mm</button>
         <button type="button" class="pill" data-spec="75">75mm</button>
       </div>
-      <p class="spec-info" id="specInfo">Finish 58mm · bleed 3mm · with bleed 64mm</p>
+      <p class="spec-info" id="specInfo">Finish 70mm · bleed 3mm · with bleed 76mm</p>
       <div class="spec-table" id="specTable"></div>
       <p class="hint">Switching size fully preserves position / zoom / rotation.</p>
       <div class="sub-label">Shape / format</div>
@@ -386,7 +387,7 @@
       </div>
       <input type="file" id="queueInput" class="file-input-hidden" accept="image/jpeg,image/png,image/webp,image/gif,image/*" multiple aria-label="Choose queue images" />
       <div class="queue-list" id="queueList"></div>
-      <p class="hint">When on, the A4 sheet cycles through the queue in order (handy for a matching set); when off it repeats one design. Queue images are not used by the single-image editor.</p>
+      <p class="hint">When on, the A4 sheet cycles through the queue in order (handy for a matching set); when off it repeats one design. Click any thumbnail to load that badge into the editor and adjust it on its own — position / zoom / rotation / flip / filters are stored per image — click the same thumbnail again to return to the main image.</p>
     </section>
 
     <!-- 5 Export -->
@@ -536,7 +537,7 @@
     <div class="card editor-card">
       <div class="editor-head">
         <h2 class="card-title">Crop editor</h2>
-        <span class="badge-live" id="editorBadge">58mm</span>
+        <span class="badge-live" id="editorBadge">70mm</span>
       </div>
       <div class="editor-stage" id="editorStage">
         <canvas id="editorCanvas" class="editor-canvas"></canvas>
@@ -591,20 +592,21 @@
                 <p>All processing happens in the browser via Canvas; the image is never uploaded, so it protects privacy and previews instantly. It suits creators who print their own merch or event materials, and designers who also need social images and icons in one pass.</p>
 
                 <h3>What actually defines a badge spec? Finish, bleed, and with-bleed</h3>
-                <p>Three sizes matter in print: the <strong>finished diameter</strong> is the final cut circle (e.g. 58mm); the <strong>bleed</strong> is the extra ring outside the finish — cutters are imperfect, so any artwork within 2–3mm of the edge gets trimmed, and you must leave room; the <strong>with-bleed diameter</strong> = finish + bleed on both sides, and that is the real edge length of your delivered file. In this tool the specs 32/44/58/75mm are finished diameters, with with-bleed diameters of 36/48/64/81mm.</p>
+                <p>Three sizes matter in print: the <strong>finished diameter</strong> is the final cut circle (e.g. 58mm); the <strong>bleed</strong> is the extra ring outside the finish — cutters are imperfect, so any artwork within 2–3mm of the edge gets trimmed, and you must leave room; the <strong>with-bleed diameter</strong> = finish + bleed on both sides, and that is the real edge length of your delivered file. In this tool the specs 32/44/58/70/75mm are finished diameters, with with-bleed diameters of 36/48/64/76/81mm.</p>
 
-                <h3>Pixel output for all four specs (300 DPI, with-bleed square PNG)</h3>
-                <p>Formula: <strong>with-bleed pixels = with-bleed diameter(mm) × 300 ÷ 25.4</strong>. The table gives the full export parameters at the default 300 DPI; font sizes use the tool's default 11% ratio:</p>
+                <h3>Pixel output for all five specs (300 DPI, with-bleed square PNG)</h3>
+                <p>Formula: <strong>with-bleed pixels = with-bleed diameter(mm) × 300 ÷ 25.4</strong>. The table gives the full export parameters for all five specs at the default 300 DPI; font sizes use the tool's default 11% ratio:</p>
                 <table class="ref-table">
                 <thead><tr><th>Spec (finish)</th><th>Bleed</th><th>With-bleed</th><th>With-bleed square(px)</th><th>Cut circle(px)</th><th>Safe radius(px)</th><th>Font(px,11%)</th></tr></thead>
                 <tbody>
                 <tr><td>32mm</td><td>2mm</td><td>36mm</td><td>425</td><td>378</td><td>165</td><td>41.6</td></tr>
                 <tr><td>44mm</td><td>2mm</td><td>48mm</td><td>567</td><td>520</td><td>236</td><td>57.2</td></tr>
-                <tr><td>58mm (default)</td><td>3mm</td><td>64mm</td><td>756</td><td>685</td><td>319</td><td>75.4</td></tr>
+                <tr><td>58mm</td><td>3mm</td><td>64mm</td><td>756</td><td>685</td><td>319</td><td>75.4</td></tr>
+                <tr><td>70mm (default)</td><td>3mm</td><td>76mm</td><td>898</td><td>827</td><td>390</td><td>90.9</td></tr>
                 <tr><td>75mm</td><td>3mm</td><td>81mm</td><td>957</td><td>886</td><td>419</td><td>97.5</td></tr>
                 </tbody>
                 </table>
-                <p><strong>Note:</strong> the "safe area" is the ring inset 2mm from the cut line (shown as a light-green dashed circle by the tool); text and key artwork should sit inside it — cutter error may reach outside the safe area but must never reach inside it. A 58mm image has 75px text on a 756px canvas because it is meant to be printed and read on a physical object, not used as a small on-screen graphic.</p>
+                <p><strong>Note:</strong> the "safe area" is the ring inset 2mm from the cut line (shown as a light-green dashed circle by the tool); text and key artwork should sit inside it — cutter error may reach outside the safe area but must never reach inside it. A 70mm image has 91px text on an 898px canvas because it is meant to be printed and read on a physical object, not used as a small on-screen graphic.</p>
 
                 <h3>Social image specs (Open Graph, Twitter, GitHub — international standards)</h3>
                 <p>A badge is physical, but you often post the same art as an avatar or cover. Each platform defines its own card size; the canonical references are the Open Graph protocol, Twitter Cards, and schema.org. GitHub uses its own social preview:</p>
@@ -693,15 +695,15 @@
                 <p>The rule is direct: export pixels = display size × DPR. A 512px favicon master shows at only 16px in a tab, and the browser auto-picks the @1x–@3x tier; but when you export your own PNG, multiply by DPR for high-DPI devices.</p>
 
                 <h3>Three real examples (using the tool's default parameters, numbers from above)</h3>
-                <p><strong>Example 1 (single exact size):</strong> keep the default 58mm spec and click "Export single exact-size PNG". With-bleed 64mm × 300 ÷ 25.4 = 755.9 → rounded to <strong>756 × 756 px</strong>; the inner cut circle is about 685px and the safe radius about 319px; at the default 11% text ratio the font is about 75px. That is the precise file for the print shop.</p>
-                <p><strong>Example 2 (A4 sheet auto-clamp):</strong> default 58mm, count 20, gap 3mm. The A4 printable area is limited by an 8mm margin, and at 756px per cell it fits at most 2 columns × 4 rows = <strong>8 badges</strong>; asking for 20 is auto-clamped to 8 (block about 1547 × 3129px, ~467px side margins and ~190px top/bottom). To fit 20 at once, use 32mm (up to 35) or 44mm (up to 15) instead.</p>
+                <p><strong>Example 1 (single exact size):</strong> keep the default 70mm spec and click "Export single exact-size PNG". With-bleed 76mm × 300 ÷ 25.4 = 897.6 → rounded to <strong>898 × 898 px</strong>; the inner cut circle is about 827px and the safe radius about 390px; at the default 11% text ratio the font is about 91px. That is the precise file for the print shop.</p>
+                <p><strong>Example 2 (A4 sheet auto-clamp):</strong> default 70mm, count 20, gap 3mm. The A4 printable area is limited by an 8mm margin, and at 898px per cell it fits at most 2 columns × 3 rows = <strong>6 badges</strong>; asking for 20 is auto-clamped to 6 (block about 1831 × 2764px, ~324px side margins and ~372px top/bottom). To fit 20 at once, use 58mm (up to 8), 44mm (up to 15) or 32mm (up to 35) instead.</p>
                 <p><strong>Example 3 (text scaling and @2x retina):</strong> the same image at the default 1024px preview has a finished circle faceD = 1024 × 0.74 = 757.8px and text about 83px. For retina sharpness pick 2048px (@2x) and the text scales to about 166px. If you switch to 32mm for the same image, the single faceD is only 378px → text about 42px, about 45% smaller than the 75px at 58mm, so for small specs keep the arc text short or raise the ratio to stay legible.</p>
 
                 <h3>Frequently asked questions</h3>
-                <p><strong>Q: What pixel size is the single exact-size PNG at the default 58mm spec?</strong><br>
-                A: with-bleed 64mm at 300 DPI exports as 756 × 756 px; the cut circle is about 685px and the safe radius about 319px; the default 11% text is about 75px.</p>
-                <p><strong>Q: Why does the A4 sheet default to 20 badges but only export 8?</strong><br>
-                A: the A4 printable area is limited by an 8mm margin; at 58mm the 756px cell fits at most 2 × 4 = 8. Asking for 20 is auto-clamped to 8 (block about 1547 × 3129px). Use 32mm (up to 35) or 44mm (up to 15) to fit more.</p>
+                <p><strong>Q: What pixel size is the single exact-size PNG at the default 70mm spec?</strong><br>
+                A: with-bleed 76mm at 300 DPI exports as 898 × 898 px; the cut circle is about 827px and the safe radius about 390px; the default 11% text is about 91px.</p>
+                <p><strong>Q: Why does the A4 sheet default to 20 badges but only export 6?</strong><br>
+                A: the A4 printable area is limited by an 8mm margin; at 70mm the 898px cell fits at most 2 × 3 = 6. Asking for 20 is auto-clamped to 6 (block about 1831 × 2764px). Use 58mm (up to 8), 44mm (up to 15) or 32mm (up to 35) to fit more.</p>
                 <p><strong>Q: How big is the arc text by default, and is it legible at 32mm?</strong><br>
                 A: font = finished circle × 11%. About 75px at 58mm and about 42px at 32mm (about 55%). The physical diameter is smaller so the text is smaller; keep it short, raise the ratio, and stay inside the safe area.</p>
                 <p><strong>Q: When is transparent background useful, and does it work with the realistic metal effect?</strong><br>

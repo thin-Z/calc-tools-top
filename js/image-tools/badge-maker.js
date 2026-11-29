@@ -82,6 +82,10 @@
     "图": "Image ",
     "尚未添加图片": "No images added yet",
     "移除": "Remove",
+    "编辑这张图：": "Edit this badge: ",
+    "正在单独编辑：": "Editing on its own: ",
+    "（再点该缩略图回到主图）": " (click the same thumbnail again to go back to the main image)",
+    "点缩略图可单独调整该张，每张各自保留位置 / 缩放 / 旋转": "Click a thumbnail to adjust that badge separately — each keeps its own position / zoom / rotation",
     " 张": " pcs",
     "当前 A4 拼版将循环填入 ": "A4 sheet will cycle through ",
     " 张不同图案": " different designs",
@@ -147,9 +151,10 @@
     { id: '32', label: '32mm', diameter: 32, bleed: 2, total: 36 },
     { id: '44', label: '44mm', diameter: 44, bleed: 2, total: 48 },
     { id: '58', label: '58mm', diameter: 58, bleed: 3, total: 64 },
+    { id: '70', label: '70mm', diameter: 70, bleed: 3, total: 76 },
     { id: '75', label: '75mm', diameter: 75, bleed: 3, total: 81 }
   ];
-  var DEFAULT_SPEC_ID = '58';
+  var DEFAULT_SPEC_ID = '70';
 
   /* =====================================================================
    * 全局状态
@@ -176,8 +181,14 @@
     shape: 'circle',          // 形状/版型：circle | square | heart | card
     bgColor: '#FFFFFF',       // 徽章底色（图片未覆盖处 / 纯圆底）
     rimColor: '#C8D0DA',      // 拟真效果金属包边基色（派生 7 档明暗渐变）
-    queue: []                // 多图拼版队列：[{image, imgW, imgH, name}]
+    queue: [],               // 多图拼版队列：[{image, imgW, imgH, name, tx, ty, zoom, rot, flipH, flipV, brightness, contrast, saturation}]
+    editIndex: -1,           // 正在编辑的队列项索引（-1 = 编辑主图）。state 的变换字段此时是该项的「编辑缓冲」
+    main: null               // 切去编辑队列图之前暂存的主图上下文（image + 变换），回到主图时还原
   };
+
+  /** 可分别编辑的变换字段（主图与每张队列图各存一份） */
+  var TX_KEYS = ['tx', 'ty', 'zoom', 'rot', 'flipH', 'flipV', 'brightness', 'contrast', 'saturation'];
+  var DEFAULT_TX = { tx: 0, ty: 0, zoom: 1, rot: 0, flipH: false, flipV: false, brightness: 0, contrast: 0, saturation: 0 };
 
   var opts = {
     mode: 'preview',          // preview | print
@@ -232,6 +243,81 @@
       if (SPECS[i].id === id) { return SPECS[i]; }
     }
     return SPECS[2];
+  }
+
+  /* ---------------------------------------------------------------------
+   * 编辑对象：主图 / 队列第 N 张（每张图各自保存位置·缩放·旋转·翻转·滤镜）
+   * ---------------------------------------------------------------------
+   * 模型：state 的 TX_KEYS 字段始终是「当前编辑对象」的实时值（编辑缓冲），
+   *       队列项的同名字段是持久值。切换对象前 syncEditTarget() 回写，
+   *       绘制 / 导出前也回写一次，保证任何路径都不会丢改动。
+   * =================================================================== */
+
+  function grabEditCtx() {
+    var o = {
+      image: state.image, imgW: state.imgW, imgH: state.imgH,
+      hasImage: state.hasImage, downsampled: state.downsampled
+    };
+    for (var i = 0; i < TX_KEYS.length; i++) { o[TX_KEYS[i]] = state[TX_KEYS[i]]; }
+    return o;
+  }
+
+  /** 队列项 → 上下文（缺字段回落默认值，兼容 11-30 之前保存的旧工程 / 旧草稿） */
+  function queueItemCtx(item) {
+    var o = { image: item.image, imgW: item.imgW, imgH: item.imgH, hasImage: true, downsampled: false };
+    for (var i = 0; i < TX_KEYS.length; i++) {
+      var k = TX_KEYS[i];
+      o[k] = (item[k] === undefined || item[k] === null) ? DEFAULT_TX[k] : item[k];
+    }
+    return o;
+  }
+
+  function applyEditCtx(src) {
+    state.image = src.image || null;
+    state.imgW = src.imgW || 0;
+    state.imgH = src.imgH || 0;
+    state.hasImage = !!src.hasImage;
+    state.downsampled = !!src.downsampled;
+    for (var i = 0; i < TX_KEYS.length; i++) {
+      var k = TX_KEYS[i];
+      state[k] = (src[k] === undefined || src[k] === null) ? DEFAULT_TX[k] : src[k];
+    }
+  }
+
+  /** 编辑缓冲 → 当前队列项 */
+  function syncEditTarget() {
+    if (state.editIndex < 0) { return; }
+    var it = state.queue[state.editIndex];
+    if (!it) { return; }
+    for (var i = 0; i < TX_KEYS.length; i++) { it[TX_KEYS[i]] = state[TX_KEYS[i]]; }
+  }
+
+  /** 切换编辑对象：-1 = 主图，>=0 = 队列第 idx 张 */
+  function selectQueueItem(idx) {
+    if (idx >= state.queue.length) { idx = -1; }
+    if (idx === state.editIndex) { return; }
+    syncEditTarget();
+    if (state.editIndex < 0 && idx >= 0) { state.main = grabEditCtx(); }
+    if (idx >= 0) {
+      state.editIndex = idx;
+      applyEditCtx(queueItemCtx(state.queue[idx]));
+    } else {
+      state.editIndex = -1;
+      var m = state.main;
+      state.main = null;
+      if (m) { applyEditCtx(m); }
+    }
+    syncUIFromState();
+    renderQueueList();
+    renderAll();
+    scheduleDraftSave();
+  }
+
+  /** 当前编辑对象是队列第几张（用于提示文案） */
+  function editingQueueName() {
+    if (state.editIndex < 0) { return ''; }
+    var it = state.queue[state.editIndex];
+    return it ? String(it.name || '') : '';
   }
 
   function toast(msg) {
@@ -764,6 +850,8 @@
   function drawEditor() {
     var cv = $('editorCanvas');
     if (!cv.clientWidth) { return; }
+    // 编辑缓冲 → 当前队列项：拖动 / 滑杆 / 键盘微调都在下一次重绘时落盘
+    syncEditTarget();
     var p = prepCanvas(cv);
     var ctx = p.ctx;
     var cx = p.w / 2;
@@ -844,9 +932,15 @@
    * @param {number} cx 圆心 X（像素，含出血圆）
    * @param {number} cy 圆心 Y
    * @param {number} cellPx 含出血圆直径（像素）
+   * @param {object} item 多图拼版的队列项（自带 tx/ty/zoom/rot/flip/滤镜）；省略则用主图
+   * @param {boolean} plain 缩略图模式：不画辅助线与文字标注
    */
-  function drawPrintBadge(ctx, cx, cy, cellPx, item) {
+  function drawPrintBadge(ctx, cx, cy, cellPx, item, plain) {
     var spec = getSpec(state.specId);
+    // 每张队列图用自己的变换；缺字段回落默认值（兼容旧工程）
+    var st = item ? queueItemCtx(item) : state;
+    // 队列项不带 specId（全局规格），必须补上：baseFitFor 依赖它算「含出血 cover」
+    st.specId = state.specId;
     var ratio = spec.diameter / spec.total;
     var bleedR = cellPx / 2;
     var cutR = bleedR * ratio;
@@ -865,7 +959,7 @@
       ctx.save();
       tracePath(ctx, cx, cy, bleedR, state.shape);
       ctx.clip();
-      renderImageTo(ctx, cx, cy, cellPx * ratio, state, item);
+      renderImageTo(ctx, cx, cy, cellPx * ratio, st, item || null);
       ctx.restore();
     }
 
@@ -885,7 +979,7 @@
     var font = Math.max(9, cellPx * 0.027);
 
     // 3) 辅助线
-    if (opts.showGuides) {
+    if (opts.showGuides && !plain) {
       // 出血线（最外，红色虚线）
       ctx.save();
       ctx.setLineDash([bleedR * 0.10, bleedR * 0.07]);
@@ -914,7 +1008,7 @@
     }
 
     // 4) 文字标注
-    if (opts.showLabels) {
+    if (opts.showLabels && !plain) {
       ctx.save();
       ctx.font = '600 ' + font + 'px ' + getComputedStyle(document.body).fontFamily;
       ctx.textAlign = 'center';
@@ -1036,12 +1130,13 @@
     var w = layout.pageW * k;
     var h = layout.pageH * k;
 
-    // 多图拼版：启用队列且队列非空时，每格循环使用各自的队列图
+    // 多图拼版：启用队列且队列非空时，每格循环使用各自的队列图（含各自的变换）
+    syncEditTarget();
     var sources = null;
     if (opts.useQueue && state.queue.length) {
       sources = [];
       for (var q = 0; q < state.queue.length; q++) {
-        sources.push({ image: state.queue[q].image, imgW: state.queue[q].imgW, imgH: state.queue[q].imgH });
+        sources.push(state.queue[q]);
       }
     }
 
@@ -1260,7 +1355,8 @@
       tx: state.tx, ty: state.ty, zoom: state.zoom, rot: state.rot,
       flipH: state.flipH, flipV: state.flipV,
       brightness: state.brightness, contrast: state.contrast, saturation: state.saturation,
-      specId: state.specId
+      specId: state.specId,
+      editIndex: state.editIndex
     };
   }
 
@@ -1286,6 +1382,11 @@
 
   function applySnapshot(snap) {
     if (!snap) { return; }
+    // 撤销可能跨编辑对象（主图 ↔ 队列第 N 张）：先切到快照对应的对象，
+    // 否则会把 A 图的数值写到 B 图上
+    if (typeof snap.editIndex === 'number' && snap.editIndex !== state.editIndex) {
+      selectQueueItem(snap.editIndex);
+    }
     state.tx = snap.tx;
     state.ty = snap.ty;
     state.zoom = snap.zoom;
@@ -1429,6 +1530,8 @@
       toast(L('请选择图片文件（JPG / PNG / WebP / GIF）'));
       return;
     }
+    // 正在编辑队列图时先回主图：否则新图会顶替队列图的编辑缓冲，状态错位
+    if (state.editIndex >= 0) { selectQueueItem(-1); }
 
     var useBitmap = (typeof createImageBitmap === 'function');
 
@@ -1504,6 +1607,7 @@
   }
 
   function clearImage() {
+    if (state.editIndex >= 0) { selectQueueItem(-1); }
     state.image = null;
     state.imgW = 0;
     state.imgH = 0;
@@ -1541,6 +1645,15 @@
     state.imgH = c.height;
     state.hasImage = true;
     state.downsampled = false;
+    // 去背景 / 智能增强改的是像素：编辑队列图时必须回写该队列项，
+    // 否则 A4 拼版仍用旧位图（渲染与导出一致性）
+    if (state.editIndex >= 0 && state.queue[state.editIndex]) {
+      var it = state.queue[state.editIndex];
+      it.image = c;
+      it.imgW = c.width;
+      it.imgH = c.height;
+      renderQueueList();
+    }
     syncUIFromState();
     pushHistory(false);
     renderAll();
@@ -2175,21 +2288,46 @@
   }
 
   function addQueueItem(source, w, h, name) {
-    var item = { image: source, imgW: w, imgH: h, name: name || (L('图') + (state.queue.length + 1)) };
+    var item = {
+      image: source, imgW: w, imgH: h,
+      name: name || (L('图') + (state.queue.length + 1)),
+      // 每张图自带一份变换：默认 cover 居中，滤镜沿用当前观感
+      tx: 0, ty: 0, zoom: 1, rot: 0, flipH: false, flipV: false,
+      brightness: state.brightness, contrast: state.contrast, saturation: state.saturation
+    };
     state.queue.push(item);
     renderQueueList();
     updateQueueHint();
+    renderAll();
     scheduleDraftSave();
   }
 
   function removeQueueItem(idx) {
     if (idx < 0 || idx >= state.queue.length) { return; }
+    // 先回主图：编辑缓冲不能指向即将被删掉的项
+    if (state.editIndex === idx) { selectQueueItem(-1); }
     var it = state.queue[idx];
     try { if (it.image && it.image.close) { it.image.close(); } } catch (e) {}
     state.queue.splice(idx, 1);
+    if (state.editIndex > idx) { state.editIndex--; }
     renderQueueList();
     updateQueueHint();
+    renderAll();
     scheduleDraftSave();
+  }
+
+  /** 缩略图：直接画「该张图按自己变换裁好的成品外观」，一眼看出与别张的差异 */
+  function queueThumb(item) {
+    var cv = document.createElement('canvas');
+    cv.width = 128; cv.height = 128;
+    cv.className = 'q-thumb';
+    try {
+      var ctx = cv.getContext('2d');
+      ctx.fillStyle = '#FFFFFF';
+      ctx.fillRect(0, 0, 128, 128);
+      drawPrintBadge(ctx, 64, 64, 120, item, true);
+    } catch (e) { /* 画不出就留白，不影响点击编辑 */ }
+    return cv;
   }
 
   function renderQueueList() {
@@ -2204,21 +2342,29 @@
     }
     for (var i = 0; i < state.queue.length; i++) {
       (function (idx) {
+        var item = state.queue[idx];
         var wrap = document.createElement('div');
-        wrap.className = 'queue-item';
-        var thumb = document.createElement('img');
-        thumb.alt = state.queue[idx].name;
-        try {
-          var c = document.createElement('canvas');
-          c.width = state.queue[idx].imgW || 1; c.height = state.queue[idx].imgH || 1;
-          c.getContext('2d').drawImage(state.queue[idx].image, 0, 0, c.width, c.height);
-          thumb.src = c.toDataURL('image/png');
-        } catch (e) { thumb.src = ''; }
+        wrap.className = 'queue-item' + (idx === state.editIndex ? ' is-editing' : '');
+        // 选中按钮与移除按钮必须是**兄弟**节点：按钮里再套按钮会触发
+        // axe 的 nested-interactive（严重的无障碍缺陷）
+        var pick = document.createElement('button');
+        pick.type = 'button';
+        pick.className = 'q-pick';
+        pick.setAttribute('aria-pressed', idx === state.editIndex ? 'true' : 'false');
+        var label = L('编辑这张图：') + (item.name || '');
+        pick.setAttribute('aria-label', label);
+        pick.title = label;
+        pick.appendChild(queueThumb(item));
+        // 再点一次已选中的缩略图 = 回到主图（队列里没有「主图」缩略图，需要这个退路）
+        pick.addEventListener('click', function () {
+          selectQueueItem(idx === state.editIndex ? -1 : idx);
+        });
         var rm = document.createElement('button');
         rm.className = 'q-remove'; rm.type = 'button'; rm.textContent = '×';
         rm.setAttribute('aria-label', L('移除'));
         rm.addEventListener('click', function (e) { e.stopPropagation(); removeQueueItem(idx); });
-        wrap.appendChild(thumb); wrap.appendChild(rm);
+        wrap.appendChild(pick);
+        wrap.appendChild(rm);
         box.appendChild(wrap);
       })(i);
     }
@@ -2226,11 +2372,10 @@
 
   function updateQueueHint() {
     $('queueCount').textContent = state.queue.length + L(' 张');
-    var btn = $('btnExportA4');
-    var pdf = $('btnExportA4PDF');
-    var info = state.queue.length
-      ? L('当前 A4 拼版将循环填入 ') + state.queue.length + L(' 张不同图案')
-      : L('未启用队列：A4 拼版使用同一图案阵列');
+    if (!state.queue.length) { return; }
+    var info = state.editIndex >= 0
+      ? L('正在单独编辑：') + editingQueueName() + L('（再点该缩略图回到主图）')
+      : L('点缩略图可单独调整该张，每张各自保留位置 / 缩放 / 旋转');
     $('printPixelHint').textContent = info;
   }
 
@@ -2240,13 +2385,15 @@
 
   var DRAFT_KEY = 'calcBadgeMakerDraft_v1';
 
-  function imageToDataURL() {
-    if (!state.hasImage) { return null; }
+  function imageToDataURL() { return imageToDataURLOf(state); }
+
+  function imageToDataURLOf(src) {
+    if (!src || !src.hasImage || !src.image) { return null; }
     try {
       var tmp = document.createElement('canvas');
-      tmp.width = state.imgW || 1;
-      tmp.height = state.imgH || 1;
-      tmp.getContext('2d').drawImage(state.image, 0, 0, tmp.width, tmp.height);
+      tmp.width = src.imgW || 1;
+      tmp.height = src.imgH || 1;
+      tmp.getContext('2d').drawImage(src.image, 0, 0, tmp.width, tmp.height);
       return tmp.toDataURL('image/png');
     } catch (e) { return null; }
   }
@@ -2256,31 +2403,40 @@
     var omitted = false;
     var total = 0;
     for (var i = 0; i < state.queue.length; i++) {
-      var url = queueItemToDataURL(state.queue[i]);
+      var it = state.queue[i];
+      var url = queueItemToDataURL(it);
       if (!url || url.length > 1400000 || total + url.length > 4000000) { omitted = true; continue; }
       total += url.length;
-      items.push({ name: state.queue[i].name, image: url });
+      // 每张图的位置 / 缩放 / 旋转 / 翻转 / 滤镜一并保存，载入后各自还原
+      items.push({
+        name: it.name, image: url,
+        tx: it.tx, ty: it.ty, zoom: it.zoom, rot: it.rot,
+        flipH: !!it.flipH, flipV: !!it.flipV,
+        brightness: it.brightness || 0, contrast: it.contrast || 0, saturation: it.saturation || 0
+      });
     }
     return { items: items, omitted: omitted };
   }
 
   function serializeProject() {
     var q = serializeQueue();
+    // 正在编辑队列图时，state 是该项的编辑缓冲；工程里保存的「主图」必须用暂存上下文
+    var mainCtx = (state.editIndex >= 0 && state.main) ? state.main : grabEditCtx();
     return {
       app: 'calc-tools-badge-maker',
       version: 1,
       savedAt: Date.now(),
       state: {
-        tx: state.tx, ty: state.ty, zoom: state.zoom, rot: state.rot,
-        flipH: state.flipH, flipV: state.flipV,
-        brightness: state.brightness, contrast: state.contrast, saturation: state.saturation,
+        tx: mainCtx.tx, ty: mainCtx.ty, zoom: mainCtx.zoom, rot: mainCtx.rot,
+        flipH: mainCtx.flipH, flipV: mainCtx.flipV,
+        brightness: mainCtx.brightness, contrast: mainCtx.contrast, saturation: mainCtx.saturation,
         specId: state.specId,
         text: state.text,
         border: state.border,
         shape: state.shape,
         bgColor: state.bgColor,
         rimColor: state.rimColor,
-        image: imageToDataURL(),
+        image: imageToDataURLOf(mainCtx),
         queue: q.items,
         queueOmitted: q.omitted
       },
@@ -2315,6 +2471,9 @@
   function applyProjectData(data) {
     if (!data || !data.state) { toast(L('工程文件格式不正确')); return; }
     var s = data.state;
+    // 载入一律回到「主图」编辑态：编辑缓冲不能沿用上一份工程的选中项
+    state.editIndex = -1;
+    state.main = null;
     if (data.opts) {
       opts.realistic = !!data.opts.realistic;
       opts.transparentBg = !!data.opts.transparentBg;
@@ -2346,7 +2505,14 @@
         (function (entry) {
           var qimg = new Image();
           qimg.onload = function () {
-            state.queue.push({ image: qimg, imgW: qimg.naturalWidth, imgH: qimg.naturalHeight, name: entry.name || (L('图') + (state.queue.length + 1)) });
+            state.queue.push({
+              image: qimg, imgW: qimg.naturalWidth, imgH: qimg.naturalHeight,
+              name: entry.name || (L('图') + (state.queue.length + 1)),
+              tx: entry.tx || 0, ty: entry.ty || 0,
+              zoom: (typeof entry.zoom === 'number' && entry.zoom > 0) ? entry.zoom : 1,
+              rot: entry.rot || 0, flipH: !!entry.flipH, flipV: !!entry.flipV,
+              brightness: entry.brightness || 0, contrast: entry.contrast || 0, saturation: entry.saturation || 0
+            });
             renderQueueList(); updateQueueHint();
             pending--; if (pending === 0) { renderAll(); }
           };

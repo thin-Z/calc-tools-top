@@ -765,7 +765,22 @@ body.is-fullscreen .preview-card{ display:flex; flex-direction:column; min-heigh
   position:relative; width:48px; height:48px; border-radius:10px; overflow:hidden;
   border:1px solid var(--line); background:rgba(var(--bm-black-rgb), .04);
 }
-.queue-item img{ width:100%; height:100%; object-fit:cover; display:block; }
+/* 选中按钮铺满整格；移除按钮叠在右上角，两者是兄弟节点（不嵌套，避免 a11y nested-interactive） */
+.queue-item .q-pick{
+  display:block; width:100%; height:100%; padding:0; border:0; background:none; cursor:pointer;
+}
+.queue-item img,
+.queue-item .q-thumb{ width:100%; height:100%; object-fit:cover; display:block; pointer-events:none; }
+/* 正在编辑的那张：品牌色描边 + 外环 + 轻微上浮 + 加粗底条，48px 小图也能一眼认出 */
+.queue-item.is-editing{
+  border-color:var(--primary); box-shadow:0 0 0 2px var(--accent-40);
+  transform:translateY(-2px);
+}
+.queue-item.is-editing::after{
+  content:''; position:absolute; left:0; right:0; bottom:0; height:4px;
+  background:var(--primary); pointer-events:none;
+}
+.queue-item .q-pick:focus-visible{ outline:2px solid var(--primary); outline-offset:-2px; }
 .queue-item .q-remove{
   position:absolute; top:1px; right:1px; width:18px; height:18px; line-height:16px; text-align:center;
   border:none; border-radius:50%; background:rgba(var(--bm-panel2-rgb), .72); color:var(--white); font-size:12px; cursor:pointer; padding:0;
