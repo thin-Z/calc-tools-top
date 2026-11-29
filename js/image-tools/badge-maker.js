@@ -82,6 +82,14 @@
     "图": "Image ",
     "尚未添加图片": "No images added yet",
     "移除": "Remove",
+    "同步当前调整到全部": "Copy this adjustment to all",
+    "再点一次覆盖其余 ": "Click again to overwrite the other ",
+    "已同步到全部 ": "Copied to all ",
+    "将覆盖其余 ": "Overwrites the other ",
+    "先选中一张队列图": "Select a queue image first",
+    "请先在队列中选中一张图": "Select a queue image first",
+    "请先在队列中选中一张图（至少 2 张）": "Select a queue image first (at least 2 images)",
+    "队列至少要有 2 张才能同步": "Need at least 2 images to copy",
     "编辑这张图：": "Edit this badge: ",
     "正在单独编辑：": "Editing on its own: ",
     "（再点该缩略图回到主图）": " (click the same thumbnail again to go back to the main image)",
@@ -319,6 +327,26 @@
     var it = state.queue[state.editIndex];
     return it ? String(it.name || '') : '';
   }
+
+  /** 把当前编辑对象的调整（位置 / 缩放 / 旋转 / 翻转 / 滤镜）复制给队列其余所有图 */
+  function syncAdjustToAll() {
+    if (state.editIndex < 0) { toast(L('请先在队列中选中一张图')); return; }
+    if (state.queue.length < 2) { toast(L('队列至少要有 2 张才能同步')); return; }
+    syncEditTarget();
+    var src = {};
+    for (var i = 0; i < TX_KEYS.length; i++) { src[TX_KEYS[i]] = state[TX_KEYS[i]]; }
+    for (var q = 0; q < state.queue.length; q++) {
+      for (var k = 0; k < TX_KEYS.length; k++) { state.queue[q][TX_KEYS[k]] = src[TX_KEYS[k]]; }
+    }
+    renderQueueList();
+    updateQueueHint();
+    renderAll();
+    scheduleDraftSave();
+    toast(L('已同步到全部 ') + state.queue.length + L(' 张'));
+  }
+
+  /** 「同步到全部」两步确认的复位定时器（3.5s 内不再点就退回普通态） */
+  var syncArmedTimer = null;
 
   function toast(msg) {
     var el = $('toast');
@@ -2372,6 +2400,19 @@
 
   function updateQueueHint() {
     $('queueCount').textContent = state.queue.length + L(' 张');
+    // 「同步到全部」只在「选中某张队列图 + 队列 ≥2 张」时可用
+    var syncBtn = $('btnSyncAll');
+    if (syncBtn) {
+      var canSync = state.editIndex >= 0 && state.queue.length > 1;
+      syncBtn.disabled = !canSync;
+      if (!syncBtn.hasAttribute('data-armed')) { syncBtn.textContent = L('同步当前调整到全部'); }
+      var st = $('syncState');
+      if (st) {
+        st.textContent = canSync
+          ? L('将覆盖其余 ') + (state.queue.length - 1) + L(' 张')
+          : L('先选中一张队列图');
+      }
+    }
     if (!state.queue.length) { return; }
     var info = state.editIndex >= 0
       ? L('正在单独编辑：') + editingQueueName() + L('（再点该缩略图回到主图）')
@@ -3062,6 +3103,27 @@
       });
     }
     if ($('btnAddQueue')) { $('btnAddQueue').addEventListener('click', function () { $('queueInput').click(); }); }
+    if ($('btnSyncAll')) {
+      $('btnSyncAll').addEventListener('click', function () {
+        var btn = this;
+        var n = state.queue.length;
+        if (state.editIndex < 0 || n < 2) { toast(L('请先在队列中选中一张图（至少 2 张）')); return; }
+        // 会覆盖其余图的调整 → 两步确认，避免误点毁掉已调好的其它张
+        if (btn.getAttribute('data-armed') === '1') {
+          btn.removeAttribute('data-armed');
+          if (syncArmedTimer) { clearTimeout(syncArmedTimer); syncArmedTimer = null; }
+          syncAdjustToAll();
+          return;
+        }
+        btn.setAttribute('data-armed', '1');
+        btn.textContent = L('再点一次覆盖其余 ') + (n - 1) + L(' 张');
+        if (syncArmedTimer) { clearTimeout(syncArmedTimer); }
+        syncArmedTimer = setTimeout(function () {
+          btn.removeAttribute('data-armed');
+          btn.textContent = L('同步当前调整到全部');
+        }, 3500);
+      });
+    }
     if ($('queueInput')) {
       $('queueInput').addEventListener('change', function (e) {
         if (e.target.files && e.target.files.length) { loadQueueFiles(e.target.files); }

@@ -387,6 +387,10 @@
       </div>
       <input type="file" id="queueInput" class="file-input-hidden" accept="image/jpeg,image/png,image/webp,image/gif,image/*" multiple aria-label="选择队列图片" />
       <div class="queue-list" id="queueList"></div>
+      <div class="import-row">
+        <button type="button" class="btn btn-secondary" id="btnSyncAll" disabled>同步当前调整到全部</button>
+        <span class="muted" id="syncState">先选中一张队列图</span>
+      </div>
       <p class="hint">启用后，A4 拼版按队列顺序循环填入不同图案（凑一套无料）；关闭则恢复同一图案阵列。点击任意缩略图即可把它载入编辑器单独调整——每张图的位置 / 缩放 / 旋转 / 翻转 / 滤镜各自保存，互不影响；再点一次该缩略图即回到主图。</p>
     </section>
 

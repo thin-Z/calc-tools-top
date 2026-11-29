@@ -387,6 +387,10 @@
       </div>
       <input type="file" id="queueInput" class="file-input-hidden" accept="image/jpeg,image/png,image/webp,image/gif,image/*" multiple aria-label="Choose queue images" />
       <div class="queue-list" id="queueList"></div>
+      <div class="import-row">
+        <button type="button" class="btn btn-secondary" id="btnSyncAll" disabled>Copy this adjustment to all</button>
+        <span class="muted" id="syncState">Select a queue image first</span>
+      </div>
       <p class="hint">When on, the A4 sheet cycles through the queue in order (handy for a matching set); when off it repeats one design. Click any thumbnail to load that badge into the editor and adjust it on its own — position / zoom / rotation / flip / filters are stored per image — click the same thumbnail again to return to the main image.</p>
     </section>
 
