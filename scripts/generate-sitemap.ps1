@@ -83,8 +83,24 @@ foreach ($f in $files) {
         $changefreq = "yearly"
     }
 
-    # File last modified date -> W3C Datetime (YYYY-MM-DD)
-    $lastmod = $f.LastWriteTime.ToString("yyyy-MM-dd")
+    # Content last-modified date -> W3C Datetime (YYYY-MM-DD).
+    # NOTE (2026-11-29): file mtime is NOT trustworthy in this repo. The Baidu
+    # sync disk rewrites mtimes, and `git checkout` / `git merge` stamps every
+    # checked-out file with the current time. Both make lastmod lie in opposite
+    # directions: pages edited in November kept lastmod 2026-09-30 (stale), while
+    # a fresh merge put 36 unchanged pages at today's date (fake freshness).
+    # Authoritative content date = the last commit that touched the file.
+    # Falls back to mtime when git is unavailable (e.g. an exported tarball).
+    $lastmod = $null
+    try {
+        $gitDate = & git -C $Root log -1 --format=%cs -- $name 2>$null
+        if ($LASTEXITCODE -eq 0 -and $gitDate) {
+            $lastmod = ([string]($gitDate | Select-Object -First 1)).Trim()
+        }
+    } catch { }
+    if ([string]::IsNullOrWhiteSpace($lastmod)) {
+        $lastmod = $f.LastWriteTime.ToString("yyyy-MM-dd")
+    }
 
     $pages += @{
         Path = $name
@@ -160,9 +176,13 @@ foreach ($p in $pages) {
 
 [void]$xml.AppendLine('</urlset>')
 
-# Write UTF8 without BOM
+# Write UTF8 without BOM.
+# Force LF: StringBuilder.AppendLine emits CRLF, which shows up as a whole-file
+# diff against the committed LF sitemap (and audit:pre flags CRLF in new files).
+# GSC accepts either, but keeping one line ending avoids review noise.
+$outText = $xml.ToString().Replace("`r`n", "`n")
 $utf8NoBom = New-Object System.Text.UTF8Encoding $false
-[System.IO.File]::WriteAllText("$Root\sitemap.xml", $xml.ToString(), $utf8NoBom)
+[System.IO.File]::WriteAllText("$Root\sitemap.xml", $outText, $utf8NoBom)
 
 Write-Host "Done! Generated sitemap with $($pages.Count) URLs"
 Write-Host "Skipped noindex pages: $noindexSkipped"

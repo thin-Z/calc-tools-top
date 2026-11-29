@@ -277,8 +277,19 @@ if (snippet.includes(GA4_PLACEHOLDER)) {
   snippet = stripped;
   console.warn('[build] WARN: GA4 仍为占位符（G-XXXXXXXXXX），本次构建不注入 GA4 代码以避免线上无效请求。填入真实 Measurement ID 后将自动启用。');
 } else {
-  const idMatch = snippet.match(/G-[A-Z0-9]+/);
-  console.log(`[build] GA4 已启用: ${idMatch ? idMatch[0] : '(ID 未识别)'}`);
+  // 注意：Measurement ID 不在 includes 片段里。P2-1 把 gtag.js 改成 window.load 后
+  // 由 /js/gtag-init.js 延迟注入（降 TBT），ID 只存在于该文件 → 只扫 snippet 会恒打印
+  // 「(ID 未识别)」，让人误以为 GA4 没接上（11-29 审查发现）。此处回读该文件兜底。
+  let idMatch = snippet.match(/G-[A-Z0-9]+/);
+  if (!idMatch) {
+    try {
+      const gtagInit = readFileSync(join(root, 'js', 'gtag-init.js'), 'utf8');
+      idMatch = gtagInit.match(/G-[A-Z0-9]{6,}/);
+    } catch (e) {
+      console.warn('[build] WARN: 读取 js/gtag-init.js 失败，无法确认 GA4 Measurement ID:', e.message);
+    }
+  }
+  console.log(`[build] GA4 已启用: ${idMatch ? idMatch[0] : '(ID 未识别：includes 片段与 js/gtag-init.js 均无 Measurement ID)'}`);
 }
 
 const adsenseScriptRe = /<script\b[^>]*\badsbygoogle\.js\b[^>]*>\s*<\/script>/gi;

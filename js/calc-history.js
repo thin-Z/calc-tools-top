@@ -105,11 +105,9 @@
     var restorers = {};
     var I18N = {
         zh: { title: '历史记录', empty: '暂无记录', restore: '重算', del: '删除',
-              clear: '清空历史', clearConfirm: '确定清空该工具的全部历史记录？',
-              ariaTitle: '历史记录列表' },
+              clear: '清空历史', clearConfirm: '确定清空该工具的全部历史记录？' },
         en: { title: 'History', empty: 'No records yet', restore: 'Recalculate', del: 'Delete',
-              clear: 'Clear history', clearConfirm: 'Clear all history for this tool?',
-              ariaTitle: 'History list' }
+              clear: 'Clear history', clearConfirm: 'Clear all history for this tool?' }
     };
 
     function lang() {
@@ -153,10 +151,13 @@
         var head = document.createElement('div');
         head.className = 'calc-history-head';
         // 标题用 p 而非 h3 —— 避免 h1 之后直接出现 h3 打破 heading-order（a11y）
+        // 注意：不要给 <p> 加 aria-label —— role=paragraph 属「禁止命名」角色，
+        // axe 报 aria-prohibited-attr（11-29 实测 4 节点）。列表语义改由
+        // <ul aria-labelledby> 承载，命名合法的角色是 list。
         var title = document.createElement('p');
         title.className = 'calc-history-title';
+        title.id = 'calc-history-title-' + toolId;
         title.textContent = t.title;
-        title.setAttribute('aria-label', t.ariaTitle);
         head.appendChild(title);
         var clearBtn = document.createElement('button');
         clearBtn.type = 'button';
@@ -169,6 +170,7 @@
 
         var ul = document.createElement('ul');
         ul.className = 'calc-history-list';
+        ul.setAttribute('aria-labelledby', title.id);
         // 新记录在上（时间降序展示）
         for (var i = list.length - 1; i >= 0; i--) {
             ul.appendChild(buildItem(toolId, list[i], t));
