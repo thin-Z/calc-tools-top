@@ -13,10 +13,10 @@
 <script src="/js/theme-init.js"></script>
 <script src="/js/theme-toggle.js" defer></script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>阅读时间计算器 - 免费估算阅读与朗读所需时长, 支持中英文</title>
+    <title>复杂文档阅读时间计算器 - 图表/代码分段估算，支持中英文</title>
     <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-    <meta name="description" content="免费在线阅读时间计算器, 根据文本字数估算阅读和说话所需时间, 支持中英文混合文本, 提供慢速、正常、快速三档速度设置。不同场景的阅读速度差别很大。慢速精读、快速浏览、口语朗读都不一样，因此工具提供了三档常见参考：">
-    <meta property='og:title' content='阅读时间计算器 - 工具箱里'/>
+    <meta name="description" content="免费阅读时间计算器：粘贴文本或输入字数，按慢速/正常/快速三档估算读完所需时长，中英文分别计时；复杂文档（报告、论文、合同）还能按图表、代码分段加成，给出能直接排进日程的时间预算。">
+    <meta property='og:title' content='复杂文档阅读时间计算器 - 工具箱里'/>
     <meta property='og:description' content='免费在线阅读时间计算器。根据字数自动估算阅读和说话所需时间，支持中英文混合文本，提供慢速、正常、快速三档速度设置，并评估文本难度等级。'/>
     <meta property='og:type' content='website'/>
     <meta property='og:url' content='https://www.calc-tools.top/zh/text/reading-time'/>
@@ -26,7 +26,7 @@
     <meta property='og:locale' content='zh_CN'/>
     <meta name='twitter:card' content='summary_large_image'/>
     <meta name='twitter:image' content='https://www.calc-tools.top/assets/og-image.png'/>
-    <meta name='twitter:title' content='阅读时间计算器 - 工具箱里'/>
+    <meta name='twitter:title' content='复杂文档阅读时间计算器 - 工具箱里'/>
     <meta name='twitter:description' content='免费在线阅读时间计算器。根据字数自动估算阅读和说话所需时间，支持中英文混合文本，提供慢速、正常、快速三档速度设置，并评估文本难度等级。'/>
     <link rel="canonical" href="https://www.calc-tools.top/zh/text/reading-time">
     <link rel="alternate" hreflang="zh-CN" href="https://www.calc-tools.top/zh/text/reading-time">
@@ -54,6 +54,7 @@
         "@context": "https://schema.org",
         "@type": "FAQPage",
         "mainEntity": [
+            { "@type": "Question", "name": "10 万字的复杂文档大概要读多久？", "acceptedAnswer": { "@type": "Answer", "text": "按技术材料 300 字/分钟，10 万字纯正文约 5.5 小时；含图表、代码的复杂文档要按成份分算：正文 200 分钟 + 表格 120 分钟 + 代码 133 分钟 + 插图 200 分钟，合计约 10.9 小时，几乎是按字数估算的两倍。" } },
             { "@type": "Question", "name": "为什么中英文阅读速度不能直接相加？", "acceptedAnswer": { "@type": "Answer", "text": "中文以字计、英文以词计，单位不同；中文逐字识别、英文按词形整体识别，认知负荷也不同，必须分别计时再求和，混用同一速度会失真。" } },
             { "@type": "Question", "name": "图片、代码块和表格要不要算进阅读时间？", "acceptedAnswer": { "@type": "Answer", "text": "本工具按字符/词计数，纯图片不计入，但代码块与表格中的文字会被统计。含大量代码或图表的材料，建议把结果当作上限，实际停留通常更短。" } },
             { "@type": "Question", "name": "如何估算自己的真实阅读速度？", "acceptedAnswer": { "@type": "Answer", "text": "找一篇常读类型的文章，记下字数，计时通读（不含回看），用字数÷分钟得到个人速度，重复3–5篇取平均，比通用基准更准。" } },
@@ -66,9 +67,9 @@
         {
             "@context": "https://schema.org",
             "@type": "SoftwareApplication",
-            "name": "阅读时间计算器 - 免费估算阅读与朗读所需时长, 支持中英文",
+            "name": "复杂文档阅读时间计算器 - 图表/代码分段估算，支持中英文",
             "url": "https://www.calc-tools.top/zh/text/reading-time",
-            "description": "免费在线阅读时间计算器, 根据文本字数估算阅读和说话所需时间, 支持中英文混合文本, 提供慢速、正常、快速三档速度设置。不同场景的阅读速度差别很大。慢速精读、快速浏览、口语朗读都不一样，因此工具提供了三档常见参考：",
+            "description": "免费阅读时间计算器：粘贴文本或输入字数，按慢速/正常/快速三档估算读完所需时长，中英文分别计时；复杂文档（报告、论文、合同）还能按图表、代码分段加成，给出能直接排进日程的时间预算。",
             "applicationCategory": "UtilitiesApplication",
             "operatingSystem": "Web",
             "inLanguage": "zh-CN"
@@ -90,7 +91,7 @@
     <main id="main">
         <div class="tool-page">
             <div class="tool-header">
-                <h1><svg class="ic" aria-hidden="true"><use href="/assets/icons/icons.svg#icon-book-open"></use></svg> 阅读时间计算器</h1>
+                <h1><svg class="ic" aria-hidden="true"><use href="/assets/icons/icons.svg#icon-book-open"></use></svg> 阅读时间计算器 · 复杂文档与长文</h1>
                 <p>根据文本字数估算阅读和说话所需时间，支持中英文混合文本。</p>
             </div>
             <div class="detail-like-wrap"><button class="like-btn detail-like" data-like-id="reading-time"><span class="heart"><svg class="ic" aria-hidden="true"><use href="/assets/icons/icons.svg#icon-heart"></use></svg></span> <span class="count">0</span></button></div>
@@ -234,7 +235,23 @@
             <p><strong>算例 2（英文）</strong>：一篇约 2000 词的英文博客，按正常速度 220 词/分钟，2000 ÷ 220 ≈ <strong>9 分钟</strong>。如果把它念成播客，按口语朗读 150 词/分钟，则需要约 13.3 分钟，正好接近一档短播客的时长上限。</p>
             <p><strong>算例 3（中英混排）</strong>：一段 3000 中文字 + 500 英文词的产品文档，按正常速度：3000 ÷ 400 = 7.5 分钟，500 ÷ 220 ≈ 2.3 分钟，合计约 <strong>9.8 分钟</strong>。工具的中英文分别计数是这里的关键，直接把两段相加，避免用单一速度粗暴折算导致的偏差。</p>
 
+            <h3>复杂文档怎么估得更准：图表 / 代码 / 多阶段</h3>
+            <p>纯文字的长文，字数除以速度就够用；但报告、论文、合同这类<strong>复杂文档</strong>，正文只占一部分，图表、代码、公式和反复回看才是真正吃时间的地方。按总字数估，结论往往偏乐观。实践里更可靠的做法是<strong>按成分分别计时再相加</strong>：</p>
+            <table class="ref-table">
+                <thead><tr><th>内容成分</th><th>怎么计时</th><th>经验系数</th><th>说明</th></tr></thead>
+                <tbody>
+                    <tr><td>连续正文</td><td>字数 ÷ 速度</td><td>1.0</td><td>基准，用上面那张速度表</td></tr>
+                    <tr><td>表格 / 数据页</td><td>按张估 2–4 分钟</td><td>—</td><td>要对照行列、找差异，比同字数正文慢</td></tr>
+                    <tr><td>代码块</td><td>按行估，等效速度 ×0.4</td><td>0.4</td><td>多数人只扫关键行，但会停下来想</td></tr>
+                    <tr><td>插图 / 流程图</td><td>按张估 1–3 分钟</td><td>—</td><td>复杂架构图可达 5 分钟以上</td></tr>
+                    <tr><td>公式 / 推导</td><td>按行估 0.5–1 分钟</td><td>—</td><td>要跟着推一遍才看得懂</td></tr>
+                </tbody>
+            </table>
+            <p><strong>注意：</strong>系数是编辑与教研场景里的经验折算，不是实验测量值。它的用途是把你从「看似 3 小时、实际 3 天」的误判里拉回来，而不是精确到分钟。</p>
+            <p><strong>算例 4（10 万字技术文档）</strong>：一份 10 万字的技术文档 = 6 万字正文 + 40 张表格 + 800 行代码 + 100 张插图，目标读者按技术材料的 300 字/分钟。正文 60000 ÷ 300 = 200 分钟；表格 40 × 3 = 120 分钟；代码 800 行 × 20 字 ≈ 16000 字，等效速度 300 × 0.4 = 120 字/分 → 133 分钟；插图 100 × 2 = 200 分钟。合计约 <strong>653 分钟 ≈ 10.9 小时</strong>。计划 5 个工作日读完，每天约 2.2 小时——这才是能排进日程的数字；如果直接拿 10 万字 ÷ 300 得到 5.5 小时，几乎必然低估一半。</p>
+
             <h3>常见问题（阅读时间专属）</h3>
+            <p><strong>10 万字的复杂文档大概要读多久？</strong>按技术材料 300 字/分钟算，10 万字纯正文约 5.5 小时；但含图表、代码的文档要按成分分算：正文 200 分钟 + 表格 120 分钟 + 代码 133 分钟 + 插图 200 分钟，合计约 10.9 小时，几乎是按字数估算的两倍。这也是为什么复杂文档不能只看字数。</p>
             <p><strong>为什么中英文阅读速度不能直接相加？</strong>根本原因是计量单位不同：中文以"字"计、英文以"词"计，而一个英文词平均约 5 个字母、对应中文里差不多 1.5–2 个字的信息量。此外，中文是表意文字、逐字识别，英文是字母串、靠词形整体识别，两种加工路径认知负荷不同，因此必须分别计时再求和，混在一起用同一速度折算必然失真。</p>
             <p><strong>图片、代码块和表格要不要算进阅读时间？</strong>本工具按"字符/词"计数，所以纯图片不计入，但代码块里的文字、表格里的文字都会被统计进去。这会带来偏差：一段 500 行的代码，读者往往会跳过或只扫关键几行，按字数却会被算成很长的阅读量。经验做法是，含大量代码或图表的材料，把工具结果当作"上限"，实际停留时间通常更短；也可以用<a href="/zh/text/word-counter">关键词密度</a>工具先看看正文密度，再综合判断。</p>
             <p><strong>我想估算自己的真实阅读速度，该怎么做？</strong>最可靠的办法是实测：找一篇你常读类型的文章，记下字数，用手机计时从头读到尾（不含回看），用"字数 ÷ 分钟"得到你的个人速度。重复 3–5 篇取平均，比套用通用基准更准。如果你主要读技术文档，就测技术文档；主要读小说，就测小说——场景不同，数字能差出一倍。</p>
