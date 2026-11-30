@@ -1142,6 +1142,16 @@
       "permanent": true
     },
     {
+      "source": "/en/blog/:path*",
+      "destination": "/blog/zh/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/blog",
+      "destination": "/blog/zh",
+      "permanent": true
+    },
+    {
       "source": "/en/:path*",
       "destination": "/zh/:path*",
       "permanent": true
