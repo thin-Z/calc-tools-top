@@ -1107,6 +1107,41 @@
       "permanent": true
     },
     {
+      "source": "/en/about",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/en/contact",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/en/privacy",
+      "destination": "/privacy",
+      "permanent": true
+    },
+    {
+      "source": "/en/help",
+      "destination": "/help",
+      "permanent": true
+    },
+    {
+      "source": "/en/methodology",
+      "destination": "/methodology",
+      "permanent": true
+    },
+    {
+      "source": "/en/fraction-decimal-table",
+      "destination": "/fraction-decimal-table",
+      "permanent": true
+    },
+    {
+      "source": "/en/tags/:path*",
+      "destination": "/tags/:path*",
+      "permanent": true
+    },
+    {
       "source": "/en/:path*",
       "destination": "/zh/:path*",
       "permanent": true
