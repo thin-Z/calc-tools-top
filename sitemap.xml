@@ -44,1342 +44,427 @@
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://www.calc-tools.top/blog/en/age-calc-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/age-calc-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/age-calc-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/age-calc-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/base64-encode-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/base64-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/base64-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/base64-encode-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/bmi-normal-range-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/bmi-normal-range-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/bmi-normal-range-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/bmi-normal-range-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/car-loan-calculator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/car-loan-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/car-loan-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/car-loan-calculator-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/case-converter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/case-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/case-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/case-converter-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/color-picker-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/color-picker-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/color-picker-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/color-picker-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/compound-interest-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/compound-interest-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/compound-interest-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/compound-interest-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/date-calculation-tips</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/date-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/date-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/date-calculation-tips'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/discount-calculation-tips</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/discount-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/discount-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/discount-calculation-tips'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/electricity-cost-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/electricity-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/electricity-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/electricity-cost-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/equal-installment-vs-equal-principal</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/equal-installment-vs-equal-principal'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/equal-installment-vs-equal-principal'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/equal-installment-vs-equal-principal'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/fuel-cost-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/fuel-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/fuel-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/fuel-cost-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/housing-fund-loan-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/housing-fund-loan-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/housing-fund-loan-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/housing-fund-loan-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/html-stripper-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/html-stripper-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/html-stripper-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/html-stripper-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/image-compression-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-compression-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-compression-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-compression-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/image-format-converter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-format-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-format-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-format-converter-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/image-resize-crop-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-resize-crop-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-resize-crop-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-resize-crop-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/image-to-base64-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-to-base64-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-to-base64-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-to-base64-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/json-formatter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/json-formatter-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/json-formatter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/json-formatter-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/keyword-density-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/keyword-density-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/keyword-density-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/keyword-density-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/loan-comparison-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/loan-comparison-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/loan-comparison-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/loan-comparison-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/mortgage-rate-trend-2026</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/mortgage-rate-trend-2026'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/mortgage-rate-trend-2026'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/mortgage-rate-trend-2026'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/overtime-pay-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/overtime-pay-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/overtime-pay-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/overtime-pay-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/ovulation-calculator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/ovulation-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/ovulation-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/ovulation-calculator-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/password-security-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/password-security-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/password-security-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/password-security-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/percentage-calculation-tips</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/percentage-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/percentage-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/percentage-calculation-tips'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/qr-generator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/qr-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/qr-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/qr-generator-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/random-number-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/random-number-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/random-number-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/random-number-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/reading-time-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/reading-time-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/reading-time-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/reading-time-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/standard-weight-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/standard-weight-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/standard-weight-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/standard-weight-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/tax-deduction-guide-2026</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/tax-deduction-guide-2026'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/tax-deduction-guide-2026'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/tax-deduction-guide-2026'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/tax2026-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/tax2026-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/tax2026-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/tax2026-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/text-cleaner-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/text-cleaner-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/text-cleaner-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/text-cleaner-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/text-diff-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/text-diff-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/text-diff-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/text-diff-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/unit-converter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/unit-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/unit-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/unit-converter-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/url-encode-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/url-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/url-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/url-encode-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/uuid-generator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/uuid-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/uuid-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/uuid-generator-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/word-counter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/word-counter-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/word-counter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/word-counter-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/blog/en/workday-calculator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/workday-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/workday-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/workday-calculator-guide'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://www.calc-tools.top/blog/zh/age-calc-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/age-calc-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/age-calc-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/age-calc-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/base64-encode-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/base64-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/base64-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/base64-encode-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/bmi-normal-range-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/bmi-normal-range-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/bmi-normal-range-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/bmi-normal-range-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/car-loan-calculator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/car-loan-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/car-loan-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/car-loan-calculator-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/case-converter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/case-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/case-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/case-converter-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/color-picker-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/color-picker-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/color-picker-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/color-picker-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/compound-interest-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/compound-interest-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/compound-interest-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/compound-interest-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/date-calculation-tips</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/date-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/date-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/date-calculation-tips'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/discount-calculation-tips</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/discount-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/discount-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/discount-calculation-tips'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/electricity-cost-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/electricity-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/electricity-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/electricity-cost-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/equal-installment-vs-equal-principal</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/equal-installment-vs-equal-principal'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/equal-installment-vs-equal-principal'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/equal-installment-vs-equal-principal'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/fuel-cost-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/fuel-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/fuel-cost-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/fuel-cost-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/housing-fund-loan-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/housing-fund-loan-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/housing-fund-loan-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/housing-fund-loan-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/html-stripper-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/html-stripper-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/html-stripper-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/html-stripper-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/image-compression-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-compression-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-compression-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-compression-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/image-format-converter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-format-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-format-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-format-converter-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/image-resize-crop-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-resize-crop-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-resize-crop-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-resize-crop-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/image-to-base64-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/image-to-base64-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/image-to-base64-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/image-to-base64-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/json-formatter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/json-formatter-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/json-formatter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/json-formatter-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/keyword-density-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/keyword-density-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/keyword-density-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/keyword-density-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/loan-comparison-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/loan-comparison-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/loan-comparison-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/loan-comparison-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/mortgage-rate-trend-2026</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/mortgage-rate-trend-2026'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/mortgage-rate-trend-2026'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/mortgage-rate-trend-2026'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/overtime-pay-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/overtime-pay-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/overtime-pay-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/overtime-pay-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/ovulation-calculator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/ovulation-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/ovulation-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/ovulation-calculator-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/password-security-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/password-security-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/password-security-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/password-security-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/percentage-calculation-tips</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/percentage-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/percentage-calculation-tips'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/percentage-calculation-tips'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/qr-generator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/qr-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/qr-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/qr-generator-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/random-number-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/random-number-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/random-number-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/random-number-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/reading-time-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/reading-time-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/reading-time-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/reading-time-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/standard-weight-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/standard-weight-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/standard-weight-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/standard-weight-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/tax-deduction-guide-2026</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/tax-deduction-guide-2026'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/tax-deduction-guide-2026'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/tax-deduction-guide-2026'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/tax2026-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/tax2026-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/tax2026-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/tax2026-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/text-cleaner-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/text-cleaner-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/text-cleaner-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/text-cleaner-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/text-diff-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/text-diff-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/text-diff-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/text-diff-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/unit-converter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/unit-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/unit-converter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/unit-converter-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/url-encode-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/url-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/url-encode-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/url-encode-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/uuid-generator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/uuid-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/uuid-generator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/uuid-generator-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/word-counter-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/word-counter-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/word-counter-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/word-counter-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/blog/zh/workday-calculator-guide</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/blog/zh/workday-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/blog/en/workday-calculator-guide'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/blog/en/workday-calculator-guide'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://www.calc-tools.top/en/about</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/about'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/about'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/about'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/contact</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/contact'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/contact'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/contact'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/fraction-decimal-table</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/fraction-decimal-table'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/fraction-decimal-table'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/fraction-decimal-table'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/help</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/help'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/help'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/help'/>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.5</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/methodology</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/methodology'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/methodology'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/methodology'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/privacy</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/privacy'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/privacy'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/privacy'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/bmi</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/bmi'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/bmi'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/bmi'/>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/calorie-calculator</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/calorie-calculator'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/calorie-calculator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/calorie-calculator'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/car-loan</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/car-loan'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/car-loan'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/car-loan'/>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/compound-interest</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/compound-interest'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/compound-interest'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/compound-interest'/>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/date-calc</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/date-calc'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/date-calc'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/date-calc'/>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/dca-calculator</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/dca-calculator'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/dca-calculator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/dca-calculator'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/electricity</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/electricity'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/electricity'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/electricity'/>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/housing-fund</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/housing-fund'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/housing-fund'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/housing-fund'/>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/ideal-weight</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/ideal-weight'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/ideal-weight'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/ideal-weight'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/loan-compare</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/loan-compare'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/loan-compare'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/loan-compare'/>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/mortgage</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/mortgage'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/mortgage'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/mortgage'/>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/overtime</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/overtime'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/overtime'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/overtime'/>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/percentage-calc</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/percentage-calc'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/percentage-calc'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/percentage-calc'/>
-    <lastmod>2026-11-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/tax2026</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/tax2026'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/tax2026'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/tax2026'/>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/timestamp</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/timestamp'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/timestamp'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/timestamp'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/calculators/workday-calculator</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/workday-calculator'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/workday-calculator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/workday-calculator'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/image/badge-maker</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/image/badge-maker'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/image/badge-maker'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/image/badge-maker'/>
-    <lastmod>2026-11-30</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/image/color-contrast</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/image/color-contrast'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/image/color-contrast'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/image/color-contrast'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/image</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/image'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/image'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/image'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/base64-encode</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/base64-encode'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/base64-encode'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/base64-encode'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/compress-decompress</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/compress-decompress'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/compress-decompress'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/compress-decompress'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/html-stripper</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/html-stripper'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/html-stripper'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/html-stripper'/>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/json-formatter</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/json-formatter'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/json-formatter'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/json-formatter'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/markdown-preview</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/markdown-preview'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/markdown-preview'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/markdown-preview'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/reading-time</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/reading-time'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/reading-time'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/reading-time'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/simplified-traditional</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/simplified-traditional'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/simplified-traditional'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/simplified-traditional'/>
-    <lastmod>2026-09-27</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/text-cleaner</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/text-cleaner'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/text-cleaner'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/text-cleaner'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/uuid-generator</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/uuid-generator'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/uuid-generator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/uuid-generator'/>
-    <lastmod>2026-09-29</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.calc-tools.top/en/text/word-counter</loc>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/word-counter'/>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/word-counter'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/word-counter'/>
-    <lastmod>2026-10-09</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.calc-tools.top/zh/calculators/bmi</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/bmi'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/bmi'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/bmi'/>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/calorie-calculator</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/calorie-calculator'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/calorie-calculator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/calorie-calculator'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/car-loan</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/car-loan'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/car-loan'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/car-loan'/>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/compound-interest</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/compound-interest'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/compound-interest'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/compound-interest'/>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/date-calc</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/date-calc'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/date-calc'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/date-calc'/>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/dca-calculator</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/dca-calculator'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/dca-calculator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/dca-calculator'/>
     <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/electricity</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/electricity'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/electricity'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/electricity'/>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/housing-fund</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/housing-fund'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/housing-fund'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/housing-fund'/>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/ideal-weight</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/ideal-weight'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/ideal-weight'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/ideal-weight'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/loan-compare</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/loan-compare'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/loan-compare'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/loan-compare'/>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/mortgage</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/mortgage'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/mortgage'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/mortgage'/>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/overtime</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/overtime'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/overtime'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/overtime'/>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/percentage-calc</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/percentage-calc'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/percentage-calc'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/percentage-calc'/>
     <lastmod>2026-11-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/tax2026</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/tax2026'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/tax2026'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/tax2026'/>
     <lastmod>2026-09-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/timestamp</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/timestamp'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/timestamp'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/timestamp'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/calculators/workday-calculator</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/calculators/workday-calculator'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/calculators/workday-calculator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/calculators/workday-calculator'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/image/badge-maker</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/image/badge-maker'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/image/badge-maker'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/image/badge-maker'/>
     <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/image/color-contrast</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/image/color-contrast'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/image/color-contrast'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/image/color-contrast'/>
     <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/image</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/image'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/image'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/image'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/base64-encode</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/base64-encode'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/base64-encode'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/base64-encode'/>
     <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/compress-decompress</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/compress-decompress'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/compress-decompress'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/compress-decompress'/>
     <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/html-stripper</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/html-stripper'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/html-stripper'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/html-stripper'/>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/json-formatter</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/json-formatter'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/json-formatter'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/json-formatter'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/markdown-preview</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/markdown-preview'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/markdown-preview'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/markdown-preview'/>
     <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/reading-time</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/reading-time'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/reading-time'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/reading-time'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/simplified-traditional</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/simplified-traditional'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/simplified-traditional'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/simplified-traditional'/>
     <lastmod>2026-09-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/text-cleaner</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/text-cleaner'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/text-cleaner'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/text-cleaner'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/uuid-generator</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/uuid-generator'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/uuid-generator'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/uuid-generator'/>
     <lastmod>2026-09-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.calc-tools.top/zh/text/word-counter</loc>
-    <xhtml:link rel='alternate' hreflang='zh-CN' href='https://www.calc-tools.top/zh/text/word-counter'/>
-    <xhtml:link rel='alternate' hreflang='en' href='https://www.calc-tools.top/en/text/word-counter'/>
-    <xhtml:link rel='alternate' hreflang='x-default' href='https://www.calc-tools.top/en/text/word-counter'/>
     <lastmod>2026-10-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>

@@ -223,6 +223,334 @@
     {
       "path": "en/calculators/fuel-cost.html",
       "reason": "缩面砍除（老板 10-09 定案 · pending 14 个归属批）：曝光 7 / 位次 6.5，位次好但曝光基数极小；民生刚需已由t1 档同类页覆盖"
+    },
+    {
+      "path": "blog/en/age-calc-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/base64-encode-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/bmi-normal-range-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/car-loan-calculator-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/case-converter-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/color-picker-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/compound-interest-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/date-calculation-tips.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/discount-calculation-tips.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/electricity-cost-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/equal-installment-vs-equal-principal.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/fuel-cost-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/housing-fund-loan-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/html-stripper-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/image-compression-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/image-format-converter-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/image-resize-crop-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/image-to-base64-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/index.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/json-formatter-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/keyword-density-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/loan-comparison-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/mortgage-rate-trend-2026.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/overtime-pay-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/ovulation-calculator-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/password-security-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/percentage-calculation-tips.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/qr-generator-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/random-number-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/reading-time-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/standard-weight-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/tax-deduction-guide-2026.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/tax2026-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/text-cleaner-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/text-diff-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/unit-converter-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/url-encode-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/uuid-generator-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/word-counter-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "blog/en/workday-calculator-guide.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/about.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/age-calc.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/bmi.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/calorie-calculator.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/car-loan.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/compound-interest.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/date-calc.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/dca-calculator.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/discount.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/electricity.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/housing-fund.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/ideal-weight.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/index.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/loan-compare.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/mortgage.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/overtime.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/password-strength.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/percentage-calc.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/tax2026.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/timestamp.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/calculators/workday-calculator.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/contact.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/fraction-decimal-table.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/help.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/image/badge-maker.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/image/color-contrast.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/image/index.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/index.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/methodology.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/privacy.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/base64-encode.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/compress-decompress.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/html-stripper.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/index.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/json-formatter.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/keyword-density.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/markdown-preview.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/reading-time.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/simplified-traditional.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/text-cleaner.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/uuid-generator.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
+    },
+    {
+      "path": "en/text/word-counter.html",
+      "reason": "2026-11-30 en 下线：AdSense 审查面收敛（79 条 Crawled-not-indexed 抽样 9/10 为 en，zh 0 命中）"
     }
   ],
   "pending": [],

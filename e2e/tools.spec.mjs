@@ -10,9 +10,9 @@ import { dismissCmp, trackPageErrors } from './helpers.mjs';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const TOOLS = JSON.parse(readFileSync(path.join(ROOT, 'tools.json'), 'utf8'));
 
-test.describe('51 tools x zh/en load smoke', () => {
+test.describe('51 tools x zh load smoke (en offline)', () => {
   for (const t of TOOLS) {
-    for (const lang of ['zh', 'en']) {
+    for (const lang of ['zh']) {   // 2026-11-30 en 下线，en 分支移除
       test(`[${t.slug}/${lang}] loads + controls present + no errors`, async ({ page }) => {
         const errors = trackPageErrors(page);
         const url = `/${lang}/${t.dir}/${t.slug}.html`;

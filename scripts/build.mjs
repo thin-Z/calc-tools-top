@@ -47,6 +47,7 @@ const EXCLUDE_DIRS = new Set([
   'api',
   'e2e',          // P0-3：E2E 测试源码（tools.spec.mjs 等）禁止进入生产产物
   'test-results', // P0-3：测试产物与探针输出，禁止进入生产产物
+  'en',           // 2026-11-30：en 全站下线（AdSense 审查面收敛）→ 不产出 dist，URL 由 vercel.json 301 到 zh
 ]);
 const EXCLUDE_FILES = new Set([
   '.gitignore',

@@ -22,11 +22,8 @@ import { test, expect } from '@playwright/test';
 
 const STUBS = [
   ['/zh/calculators/age-calc.html',          '/zh/calculators/date-calc'],
-  ['/en/calculators/age-calc.html',          '/en/calculators/date-calc'],
   ['/zh/calculators/discount.html',          '/zh/calculators/percentage-calc'],
-  ['/en/calculators/discount.html',          '/en/calculators/percentage-calc'],
   ['/zh/calculators/password-strength.html', '/zh/calculators/password-gen'],
-  ['/en/calculators/password-strength.html', '/en/calculators/password-gen'],
 ];
 
 // 根因（batch-0 #4，并行下复现）：存根页 <head> 中同步脚本 /js/theme-init.js 是唯一的解析阻塞点，

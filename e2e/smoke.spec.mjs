@@ -10,7 +10,7 @@ import { dismissCmp, trackPageErrors } from './helpers.mjs';
 const ROOT = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 test.describe('Homepage', () => {
-  for (const [url, name] of [['/', 'zh'], ['/en/', 'en']]) {
+  for (const [url, name] of [['/', 'zh']]) {   // 2026-11-30 en 下线，en 首页不再发布
     test(`homepage ${name} loads without runtime errors`, async ({ page }) => {
       const errors = trackPageErrors(page);
       await page.goto(url, { waitUntil: 'domcontentloaded' });
@@ -68,9 +68,7 @@ test.describe('Homepage', () => {
 test.describe('Structure and feature pages', () => {
   const pages = [
     ['/help.html', 'help-zh'],
-    ['/en/help.html', 'help-en'],
     ['/fraction-decimal-table.html', 'ref-table-zh'],
-    ['/en/fraction-decimal-table.html', 'ref-table-en'],
     ['/about.html', 'about'],
   ];
   for (const [url, name] of pages) {
@@ -140,23 +138,22 @@ test.describe('PWA', () => {
 });
 
 test.describe('Asset integrity', () => {
-  test('tools.json matches disk pages (zh/en)', async ({ request }) => {
+  test('tools.json matches disk pages (zh only; en offline)', async ({ request }) => {
     const tools = JSON.parse(readFileSync(path.join(ROOT, 'tools.json'), 'utf8'));
     // Derive the expected page count from disk so this assertion never bit-rots
     // when a tool is added/removed (was hard-coded to 49, broke at tool #50).
+    // 2026-11-30: en 全站下线（AdSense 审查面收敛）→ 只断言 zh 页存在，并反向锁定 en 已消失。
     let diskPages = 0;
-    for (const lang of ['zh', 'en']) {
-      for (const t of tools) {
-        if (existsSync(path.join(ROOT, lang, t.dir, `${t.slug}.html`))) diskPages++;
-      }
-    }
-    expect(diskPages, 'every tool must have a zh+en page on disk').toBe(tools.length * 2);
     for (const t of tools) {
-      for (const lang of ['zh', 'en']) {
-        const url = `/${lang}/${t.dir}/${t.slug}.html`;
-        const res = await request.get(url);
-        expect(res.status(), `${url} should exist`).toBe(200);
-      }
+      if (existsSync(path.join(ROOT, 'zh', t.dir, `${t.slug}.html`))) diskPages++;
     }
+    expect(diskPages, 'every tool must have a zh page on disk').toBe(tools.length);
+    for (const t of tools) {
+      const url = `/zh/${t.dir}/${t.slug}.html`;
+      const res = await request.get(url);
+      expect(res.status(), `${url} should exist`).toBe(200);
+    }
+    const enGone = await request.get('/en/calculators/bmi.html');
+    expect(enGone.status(), 'en pages must not be served after the 11-30 offline switch').toBe(404);
   });
 });

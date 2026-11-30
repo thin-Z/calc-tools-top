@@ -111,6 +111,12 @@ foreach ($f in $files) {
     }
 }
 
+# 2026-11-30: en is offline (AdSense review-surface reduction), so the site is zh-only.
+# Every hreflang alternate points at an en URL; emitting them now would make GSC
+# report "hreflang points to a non-existent page" -> skip the whole block.
+# If en comes back, the flag flips automatically (criterion: en pages in $pages).
+$hasEn = @($pages | Where-Object { $_.Path -like 'en/*' -or $_.Path -like 'blog/en/*' }).Count -gt 0
+
 # Build XML
 $xml = New-Object System.Text.StringBuilder
 [void]$xml.AppendLine('<?xml version="1.0" encoding="UTF-8"?>')
@@ -136,6 +142,7 @@ foreach ($p in $pages) {
     [void]$xml.AppendLine("    <loc>$url</loc>")
 
     # hreflang alternates (blog paths handled first)
+    if ($hasEn) {
     if ($p.Path -match '^blog/zh/') {
         $enClean = ($p.Path -replace '^blog/zh/', 'blog/en/') -replace '\.html$', '' -replace '/index$'
         [void]$xml.AppendLine("    <xhtml:link rel='alternate' hreflang='zh-CN' href='$BaseUrl$cleanPath'/>")
@@ -166,6 +173,7 @@ foreach ($p in $pages) {
         [void]$xml.AppendLine("    <xhtml:link rel='alternate' hreflang='en' href='$BaseUrl$cleanPath'/>")
         [void]$xml.AppendLine("    <xhtml:link rel='alternate' hreflang='zh-CN' href='$BaseUrl/$zhClean'/>")
         [void]$xml.AppendLine("    <xhtml:link rel='alternate' hreflang='x-default' href='$BaseUrl$cleanPath'/>")
+    }
     }
 
     [void]$xml.AppendLine("    <lastmod>$($p.LastMod)</lastmod>")

@@ -5,7 +5,7 @@ import { test, expect } from '@playwright/test';
 import { dismissCmp } from './helpers.mjs';
 
 test.describe('R-1 currency NAMES regression (cb3cfc7)', () => {
-  for (const lang of ['zh', 'en']) {
+  for (const lang of ['zh']) {   // 2026-11-30 en 下线，en 分支移除
     test(`window.NAMES / window.currencies exposed (${lang})`, async ({ page }) => {
       await page.goto(`/${lang}/calculators/currency-converter.html`, { waitUntil: 'domcontentloaded' });
       await dismissCmp(page);
@@ -122,7 +122,7 @@ test.describe('R-4 首页「查看全部」分类筛选回归 (2026-09-15)', () 
   //    regex-tester）、calculators 25→16（砍 currency-converter/pregnancy/unit-converter/random-gen/
   //    password-gen/qr-generator/fraction-calculator/ovulation/fuel-cost）。
   //    注：base64 属 image dir、base64-encode 属 text dir（两者是不同工具，勿混）。
-  for (const lang of ['zh', 'en']) {
+  for (const lang of ['zh']) {   // 2026-11-30 en 下线，en 分支移除
     test('[' + lang + '] 图片/文字工具目录归位：栏目页数量与首页区块一致', async ({ page }) => {
       // 本用例含 3 次页面导航，8 并行 + 全量套件时易触 45s 默认超时（09-16 CI 抖动实测），标记 slow
       test.slow();
@@ -145,7 +145,7 @@ test.describe('R-4 首页「查看全部」分类筛选回归 (2026-09-15)', () 
   }
 
   // 死角回归：本页每个工具都至少能被一个子分类 chip 筛出来（不得只有「全部」可见）
-  for (const lang of ['zh', 'en']) {
+  for (const lang of ['zh']) {   // 2026-11-30 en 下线，en 分支移除
     test('[' + lang + '] calculators 页无筛选死角：每个工具都归属某个子分类 chip', async ({ page }) => {
       await page.goto('/' + lang + '/calculators', { waitUntil: 'load' });
       await dismissCmp(page);
@@ -165,7 +165,7 @@ test.describe('R-4 首页「查看全部」分类筛选回归 (2026-09-15)', () 
     });
   }
 
-  for (const lang of ['zh', 'en']) {
+  for (const lang of ['zh']) {   // 2026-11-30 en 下线，en 分支移除
     for (const c of CASES) {
       test('[' + lang + '] ?cat=' + c.cat + ' 只展示该分类工具（' + c.expectCount + ' 个）', async ({ page }) => {
         await page.goto('/' + lang + '/calculators?cat=' + c.cat, { waitUntil: 'load' });

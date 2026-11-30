@@ -34,7 +34,9 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITEMAP = path.join(ROOT, 'sitemap.xml');
 const BASE = 'https://www.calc-tools.top';
-const MIN_URLS = 156;
+// 2026-11-30: en 全站下线（noindex + 从 dist 移除）→ 期望值由 156 降为 78。
+// 该值 = 源码非 noindex 页数（zh 侧），由 verify [33] check-sitemap-coverage 交叉核对。
+const MIN_URLS = 78;
 
 const failures = [];
 function fail(msg) { failures.push(msg); }
